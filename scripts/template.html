@@ -107,11 +107,10 @@ h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0 0
 .mapbar label { display: inline-flex; gap: 5px; align-items: center; cursor: pointer; }
 .mapbar .hint { margin-left: auto; color: var(--muted); font-size: 12px; }
 #map { display: block; width: 100%; height: 600px; cursor: grab; }
-#map text { font-family: var(--body); fill: var(--ink); pointer-events: none; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+#map text { font-family: var(--body); fill: var(--ink); pointer-events: none; paint-order: stroke; stroke: var(--surface); }
 #map .n path { stroke: var(--surface); stroke-width: 1.5px; cursor: pointer; }
 #map .n path.hollow { fill: var(--surface); stroke-width: 2px; }
-#map .lbl-exp { opacity: 0; }
-#map .n.lit .lbl-exp, #map.zoomed .lbl-exp { opacity: 1; }
+#map text.off:not(.lit):not(.tkeep) { opacity: 0; }
 #map .n.dim, #map line.dim, #map .n.tdim, #map line.tdim { opacity: .12; }
 #map .n.tpick path { stroke: var(--accent); stroke-width: 2.5px; }
 .mapbar select { font: inherit; font-size: 13px; max-width: 100%; padding: 3px 6px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; }
@@ -181,7 +180,7 @@ h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0 0
   <main id="main"></main>
 </div>
 
-<script src="notes-widget.js?v=4" data-site="conceptual-map-physics-math" data-legacy="bp-feedback#"></script>
+<script src="notes-widget.js?v=7" data-site="conceptual-map-physics-math" data-legacy="bp-feedback#"></script>
 
 <script id="data" type="application/json">%%DATA%%</script>
 <script>
@@ -273,7 +272,7 @@ window.MathJax = { tex: { inlineMath: [["$", "$"]] }, svg: { fontCache: "global"
       ${D.config.philosophy.length ? `<div class="philo"><h2>What this map is for</h2><ul>${D.config.philosophy.map(p => `<li>${p}</li>`).join("")}</ul></div>` : ""}
       <div class="mapbox"><div class="mapbar">${Object.entries(D.areas).map(([k, d]) => `<label><input type="checkbox" data-dom="${k}" checked> ${esc(d.label)} <span class="mark mark-${k}"></span></label>`).join("")}
         <label>Thread <select id="thread-sel" aria-label="Highlight a thread"><option value="">All (normal map)</option>${D.entries.filter(e => e.domain === "concept").map(e => `<option value="${e.id}"${e.id === threadSel ? " selected" : ""}>${esc(e.short || e.title)}</option>`).join("")}</select></label>
-        <span class="hint">Drag to pan · scroll to zoom (experiment names appear) · hover to trace links</span></div>
+        <span class="hint">Drag to pan · scroll to zoom (more names appear) · hover to trace links</span></div>
         <svg id="map" role="img" aria-label="Map of fields and their connections"></svg>
         <div class="legend">${Object.entries(D.areas).map(([k, d]) => `<div class="lg"><b>${esc(d.label)}</b>${d.areas.map(a => `<span><span class="swatch" style="background:${color(a.id)}"></span>${esc(a.label)}</span>`).join("")}</div>`).join("")}</div></div>
       <div class="block"><h2>Read across fields</h2><p class="meta" style="margin:0 0 10px">A lens shows every field's answer to one question side by side.</p>
@@ -299,7 +298,7 @@ window.MathJax = { tex: { inlineMath: [["$", "$"]] }, svg: { fontCache: "global"
     if (!mapN) return;
     const t = threadSel && byId[threadSel];
     const keep = t ? new Set([t.id, ...(t.connections || [])]) : null;
-    mapN.classed("tdim", n => !!keep && !keep.has(n.id)).classed("tpick", n => !!keep && n.id === threadSel);
+    mapN.classed("tdim", n => !!keep && !keep.has(n.id)).classed("tkeep", n => !!keep && keep.has(n.id)).classed("tpick", n => !!keep && n.id === threadSel);
     mapL.classed("tdim", l => !!keep && !(keep.has(l.source.id) && keep.has(l.target.id) && (l.source.id === threadSel || l.target.id === threadSel)))
         .classed("hot", l => !!keep && (l.source.id === threadSel || l.target.id === threadSel));
   }
@@ -335,7 +334,8 @@ window.MathJax = { tex: { inlineMath: [["$", "$"]] }, svg: { fontCache: "global"
     const xs = d3.extent(vis, d => d.x), ys = d3.extent(vis, d => d.y);
     const pad = 60, sc = Math.min(W / ((xs[1] - xs[0]) + 2 * pad || 1), H / ((ys[1] - ys[0]) + 2 * pad || 1), 1.6);
     const g = svg.append("g");
-    const zoom = d3.zoom().scaleExtent([0.3, 5]).on("zoom", ev => { g.attr("transform", ev.transform); svg.classed("zoomed", ev.transform.k > 1.6); });
+    const zoom = d3.zoom().scaleExtent([0.3, 5]).on("zoom", ev => { g.attr("transform", ev.transform); relabel(ev.transform.k); });
+    let relabel = () => {}; // set once the labels exist
     svg.call(zoom).call(zoom.transform, d3.zoomIdentity.translate(W / 2 - sc * (xs[0] + xs[1]) / 2, H / 2 - sc * (ys[0] + ys[1]) / 2).scale(sc));
     const L = g.append("g").selectAll("line").data(vlinks).join("line")
       .attr("x1", d => d.source.x).attr("y1", d => d.source.y).attr("x2", d => d.target.x).attr("y2", d => d.target.y);
@@ -349,16 +349,36 @@ window.MathJax = { tex: { inlineMath: [["$", "$"]] }, svg: { fontCache: "global"
       .style("stroke", d => d.e.domain === "experiment" ? color(d.e.area) : null)
       .on("click", (ev, d) => { location.hash = d.id; });
     N.append("title").text(d => `${d.e.title} — ${strip(d.e.one_liner)}`);
-    N.append("text").attr("dy", d => -(size(d) + 4)).attr("text-anchor", "middle")
-      .attr("class", d => d.e.domain === "experiment" ? "lbl-exp" : "")
-      .attr("font-size", d => d.e.domain === "experiment" ? 10 : 11.5).text(d => d.e.short || d.e.title);
-    mapN = N; mapL = L; applyThread();
+    // Labels in their own layer, so no symbol covers them; same data and classes as the nodes.
+    const T = g.append("g").selectAll("text").data(vis).join("text").attr("class", "n").attr("x", d => d.x).attr("text-anchor", "middle")
+      .text(d => d.e.short || d.e.title);
+    // Labels keep a constant size on screen. Best-connected fields first; a label that would overlap one
+    // already placed stays hidden until zooming in makes room (experiments only from zoom 1.6).
+    const isExp = d => d.e.domain === "experiment", fs = d => isExp(d) ? 10 : 11.5;
+    const byWeight = vis.slice().sort((a, b) => isExp(a) - isExp(b) || b.deg - a.deg);
+    let lastK = 0;
+    relabel = k => {
+      if (k === lastK) return; lastK = k;
+      const boxes = [], shown = new Set();
+      for (const d of byWeight) {
+        if (isExp(d) && k <= 1.6) continue;
+        const w = (d.e.short || d.e.title).length * fs(d) * 0.56 + 8, x = d.x * k, y = (d.y - size(d)) * k - 4;
+        const b = [x - w / 2, y - fs(d) - 2, x + w / 2, y + 3];
+        if (boxes.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) continue;
+        boxes.push(b); shown.add(d.id);
+      }
+      T.classed("off", d => !shown.has(d.id)).attr("font-size", d => fs(d) / k)
+        .attr("y", d => d.y - size(d) - 4 / k).style("stroke-width", 3 / k);
+    };
+    relabel(d3.zoomTransform(svg.node()).k);
+    const A = d3.selectAll([...N.nodes(), ...T.nodes()]);
+    mapN = A; mapL = L; applyThread();
     N.on("mouseenter", (ev, d) => {
       const nb = new Set([d.id]);
       vlinks.forEach(l => { if (l.source.id === d.id) nb.add(l.target.id); if (l.target.id === d.id) nb.add(l.source.id); });
-      N.classed("dim", n => !nb.has(n.id)).classed("lit", n => nb.has(n.id));
+      A.classed("dim", n => !nb.has(n.id)).classed("lit", n => nb.has(n.id));
       L.classed("dim", l => l.source.id !== d.id && l.target.id !== d.id).classed("hot", l => l.source.id === d.id || l.target.id === d.id);
-    }).on("mouseleave", () => { N.classed("dim", false).classed("lit", false); L.classed("dim", false); L.classed("hot", l => !!threadSel && (l.source.id === threadSel || l.target.id === threadSel)); });
+    }).on("mouseleave", () => { A.classed("dim", false).classed("lit", false); L.classed("dim", false); L.classed("hot", l => !!threadSel && (l.source.id === threadSel || l.target.id === threadSel)); });
   }
 
   /* ---------- lens ---------- */
