@@ -35,6 +35,9 @@ applications:
 frontiers:
   - Electron–Ion Collider (EIC) for nucleon structure; proton radius puzzle (mostly resolved towards the smaller value); neutron lifetime puzzle; neutron-star EOS from GW and NICER.
 connections: [standard-model, lattice-field-theory, astrophysics, effective-field-theory, hydrodynamics]
+resources:
+  - "**Review:** H. Hergert, *A Guided Tour of Ab Initio Nuclear Many-Body Theory* ([Hergert 2020](https://arxiv.org/abs/2008.05061)). Use it for computing nuclei from nuclear forces."
+  - "**Review:** Achenbach, Adhikari, Afanasev, Afzal et al., *The Present and Future of QCD* ([Achenbach et al. 2023](https://arxiv.org/abs/2303.02579)). Use it for the experimental and theoretical programme of QCD and hot and cold nuclear matter."
 cards:
   - q: What are the nuclear magic numbers?
     a: 2, 8, 20, 28, 50, 82, 126 — closed shells explained by the shell model with strong spin–orbit coupling.

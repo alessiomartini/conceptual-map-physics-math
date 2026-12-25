@@ -31,6 +31,8 @@ applications:
 frontiers:
   - High-field compact tokamaks with HTS magnets; stellarator optimization (W7-X); AI control of plasmas.
 connections: [hydrodynamics-symmetries-anomalies, electromagnetism, hydrodynamics, astrophysics, non-equilibrium]
+resources:
+  - "**Review:** E. G. Zweibel, M. Yamada, *Magnetic Reconnection in Astrophysical and Laboratory Plasmas* ([Zweibel–Yamada 2009](https://doi.org/10.1146/annurev-astro-082708-101726)). Use it for reconnection."
 cards:
   - q: What is Landau damping?
     a: Collisionless damping of plasma waves due to resonant energy exchange with particles moving near the phase velocity.

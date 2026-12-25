@@ -39,6 +39,8 @@ frontiers:
   - Precision tests of Lorentz invariance (Standard-Model Extension), motivated by quantum-gravity models that might break it.
 connections: [electromagnetism, general-relativity, qft, symmetries, classical-mechanics]
 prerequisites: [classical-mechanics, electromagnetism]
+resources:
+  - "**Review:** D. Mattingly, *Modern tests of Lorentz invariance* ([Mattingly 2005](https://arxiv.org/abs/gr-qc/0502097)). Use it for the experimental limits on Lorentz violation."
 cards:
   - q: What are the two postulates of special relativity?
     a: The laws of physics are the same in all inertial frames; the speed of light in vacuum is the same for all inertial observers.
