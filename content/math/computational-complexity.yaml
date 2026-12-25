@@ -37,6 +37,7 @@ connections: [logic-set-theory, combinatorics, graph-theory, quantum-information
 resources:
   - "Arora & Barak, *Computational Complexity: A Modern Approach*"
   - "Aaronson, *Quantum Computing Since Democritus*"
+  - "**Review:** S. Aaronson, *Why Philosophers Should Care About Computational Complexity* ([Aaronson 2011](https://arxiv.org/abs/1108.1791)). Use it for why the polynomial/exponential divide matters."
 cards:
   - q: What does the Cook–Levin theorem state?
     a: Boolean satisfiability (SAT) is NP-complete.
