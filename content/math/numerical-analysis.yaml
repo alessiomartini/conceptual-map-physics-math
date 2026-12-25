@@ -33,6 +33,8 @@ applications:
 frontiers:
   - Neural PDE solvers, randomized linear algebra, mixed-precision computing, tensor-network methods.
 connections: [linear-algebra, pde, optimization, lattice-field-theory, stochastic-processes, classical-mechanics]
+resources:
+  - "**Review:** C. Moler, C. Van Loan, *Nineteen Dubious Ways to Compute the Exponential of a Matrix, Twenty-Five Years Later* ([Moler–Van Loan 2003](https://doi.org/10.1137/S00361445024180)). Use it for a case study in why stable algorithms are subtle."
 cards:
   - q: State the Lax equivalence theorem.
     a: For a consistent finite-difference scheme for a well-posed linear initial value problem, stability is equivalent to convergence.

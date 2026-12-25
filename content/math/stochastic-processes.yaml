@@ -38,6 +38,8 @@ prerequisites: [probability-theory]
 resources:
   - "Øksendal, *Stochastic Differential Equations*"
   - "Shreve, *Stochastic Calculus for Finance II*"
+  - "**Review:** S. Chandrasekhar, *Stochastic Problems in Physics and Astronomy* ([Chandrasekhar 1943](https://doi.org/10.1103/RevModPhys.15.1)). Use it for the classic account of Brownian motion and random walks."
+  - "**Review:** R. Metzler, J. Klafter, *The random walk's guide to anomalous diffusion: a fractional dynamics approach* ([Metzler–Klafter 2000](https://doi.org/10.1016/S0370-1573%2800%2900070-3)). Use it for anomalous diffusion."
 cards:
   - q: State Itô's lemma for $f(t, X_t)$ with $dX = \mu\,dt + \sigma\,dW$.
     a: $df = (\partial_t f + \mu\,\partial_x f + \tfrac12\sigma^2\partial_x^2 f)\,dt + \sigma\,\partial_x f\,dW$.
