@@ -37,6 +37,7 @@ connections: [real-analysis, number-theory, cft, algebraic-geometry, functional-
 resources:
   - "Ahlfors, *Complex Analysis*"
   - "Needham, *Visual Complex Analysis*"
+  - "**Review:** L. Bers, *Uniformization, Moduli, and Kleinian Groups* ([Bers 1972](https://doi.org/10.1112/blms/4.3.257)). Use it for uniformization and Riemann surfaces."
 cards:
   - q: State the residue theorem.
     a: $\oint_\gamma f\,dz = 2\pi i \sum \mathrm{Res}(f, a_k)$ over poles enclosed by γ (counted with winding number).
