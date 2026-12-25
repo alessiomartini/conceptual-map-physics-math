@@ -43,6 +43,8 @@ applications:
 frontiers:
   - Generalized hydrodynamics; weak integrability breaking; integrability in AdS₃ and fishnet theories.
 connections: [classical-mechanics, cft, statistical-mechanics, condensed-matter, holography, chaos, scattering-amplitudes]
+resources:
+  - "**Review:** Beisert, Ahn, Alday, Bajnok et al., *Review of AdS/CFT Integrability: An Overview* ([Beisert et al. 2010](https://arxiv.org/abs/1012.3982)). Use it for integrability in planar gauge and string theory."
 cards:
   - q: What is the Yang–Baxter equation?
     a: "$R_{12}R_{13}R_{23} = R_{23}R_{13}R_{12}$; consistency of factorized scattering and of commuting transfer matrices."

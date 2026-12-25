@@ -50,6 +50,9 @@ frontiers:
   - Many-body quantum chaos, operator growth and Krylov complexity, scrambling, deep thermalization.
   - Links with black holes (fast scramblers) and quantum error correction.
 connections: [geophysics-climate, stability, classical-mechanics, dynamical-systems, random-matrix-theory, statistical-mechanics, black-holes, complex-systems, hydrodynamics]
+resources:
+  - "**Review:** J.-P. Eckmann, D. Ruelle, *Ergodic theory of chaos and strange attractors* ([Eckmann–Ruelle 1985](https://doi.org/10.1103/RevModPhys.57.617)). Use it for Lyapunov exponents, entropy and invariant measures."
+  - "**Review:** D'Alessio, Kafri, Polkovnikov, Rigol, *From Quantum Chaos and Eigenstate Thermalization to Statistical Mechanics and Thermodynamics* ([D'Alessio et al. 2015](https://arxiv.org/abs/1509.06411)). Use it for quantum chaos and thermalization."
 cards:
   - q: What quantity measures sensitivity to initial conditions?
     a: The (maximal) Lyapunov exponent $\\lambda$; separations grow as $e^{\\lambda t}$.
