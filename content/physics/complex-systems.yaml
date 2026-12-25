@@ -45,6 +45,7 @@ connections: [statistical-mechanics, networks, chaos, sociophysics, econophysics
 resources:
   - "Mitchell, *Complexity: A Guided Tour*"
   - "Thurner, Hanel, Klimek, *Introduction to the Theory of Complex Systems*"
+  - "**Review:** M. E. J. Newman, *Complex Systems: A Survey* ([Newman 2011](https://arxiv.org/abs/1112.1440)). Use it for a guide to the literature of the field."
 cards:
   - q: What is self-organized criticality?
     a: Driven dissipative systems that spontaneously evolve to a critical state with power-law avalanches, without parameter tuning (BTW sandpile).

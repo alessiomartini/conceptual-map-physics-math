@@ -37,6 +37,8 @@ applications:
 frontiers:
   - Metamaterials and transformation optics; topological photonics; nonlinear and strong-field electrodynamics.
 connections: [special-relativity, classical-field-theory, gauge-theory, qft, amo-physics, plasma-physics]
+resources:
+  - "**Review:** J. D. Jackson, L. B. Okun, *Historical roots of gauge invariance* ([Jackson–Okun 2000](https://arxiv.org/abs/hep-ph/0012061)). Use it for how gauge invariance emerged from electrodynamics."
 cards:
   - q: Write Maxwell's equations in covariant form.
     a: "$\\partial_\\mu F^{\\mu\\nu} = J^\\nu$ and $\\partial_{[\\lambda} F_{\\mu\\nu]} = 0$ (i.e. $dF=0$), with $F = dA$."

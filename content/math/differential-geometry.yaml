@@ -39,6 +39,7 @@ connections: [topology, general-relativity, gauge-theory, lie-theory, pde, class
 resources:
   - "Lee, *Introduction to Smooth Manifolds*"
   - "Nakahara, *Geometry, Topology and Physics*"
+  - "**Review:** Eguchi, Gilkey, Hanson, *Gravitation, gauge theories and differential geometry* ([Eguchi et al. 1980](https://doi.org/10.1016/0370-1573%2880%2990130-1)). Use it for the geometry used in gauge theory and gravity."
 cards:
   - q: State the Gauss–Bonnet theorem for a closed surface.
     a: $\int_M K\, dA = 2\pi\chi(M)$, linking total curvature to the Euler characteristic.

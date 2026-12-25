@@ -49,6 +49,7 @@ resources:
   - "Øksendal, *Stochastic Differential Equations*"
   - "Gardiner, *Stochastic Methods* (physicist's viewpoint)"
   - "Pavliotis, *Stochastic Processes and Applications*"
+  - "**Review:** D. J. Higham, *An Algorithmic Introduction to Numerical Simulation of Stochastic Differential Equations* ([Higham 2001](https://doi.org/10.1137/S0036144500378302)). Use it for simulating SDEs in practice."
 cards:
   - q: Why does an SDE need a special notion of integral?
     a: Brownian paths have infinite variation and are nowhere differentiable, so $\int \sigma\,dW$ cannot be a Riemann–Stieltjes integral; Itô defines it as an $L^2$ limit with left-point evaluation.

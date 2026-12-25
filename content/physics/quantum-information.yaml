@@ -46,6 +46,8 @@ prerequisites: [quantum-mechanics, linear-algebra]
 resources:
   - "Nielsen & Chuang, *Quantum Computation and Quantum Information*"
   - "Preskill, Caltech Ph219 lecture notes"
+  - "**Review:** R., P., M. and K. Horodecki, *Quantum entanglement* ([Horodecki et al. 2007](https://arxiv.org/abs/quant-ph/0702225)). Use it for the reference on entanglement theory."
+  - "**Review:** J. Preskill, *Quantum Computing in the NISQ era and beyond* ([Preskill 2018](https://arxiv.org/abs/1801.00862)). Use it for what present noisy devices can and cannot do."
 cards:
   - q: What does the quantum threshold theorem state?
     a: If physical error rates are below a constant threshold (and noise is suitably local), logical errors can be suppressed arbitrarily with polylogarithmic overhead.

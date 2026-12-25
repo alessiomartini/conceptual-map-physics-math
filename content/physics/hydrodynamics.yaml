@@ -27,6 +27,7 @@ key_results:
   - Relativistic hydrodynamics (Israel–Stewart, BRSSS) and the gradient expansion. ([Israel–Stewart 1979](https://doi.org/10.1016/0003-4916%2879%2990130-1), [Baier et al. 2008](https://doi.org/10.1088/1126-6708/2008/04/100))
   - "Holography: $\\eta/s = 1/4\\pi$ for a large class of strongly coupled plasmas (KSS). ([Kovtun–Son–Starinets 2004](https://arxiv.org/abs/hep-th/0405231))"
   - "Hydrodynamics as EFT: Schwinger–Keldysh effective actions (Crossley–Glorioso–Liu, Haehl–Loganayagam–Rangamani). ([Crossley–Glorioso–Liu 2015](https://arxiv.org/abs/1511.03646)) ([Haehl–Loganayagam–Rangamani 2015](https://arxiv.org/abs/1510.02494))"
+  - "With a conserved magnetic flux (a $1$-form symmetry) hydrodynamics is magnetohydrodynamics, and quantum anomalies add transport along magnetic fields and vorticity; see [[hydrodynamics-symmetries-anomalies]]. ([Grozdanov–Hofman–Iqbal 2016](https://arxiv.org/abs/1610.07392), [Son–Surówka 2009](https://arxiv.org/abs/0906.5044))"
 experiments:
   - Wind tunnels, turbulence experiments (von Kármán flow, grid turbulence).
   - "RHIC and LHC heavy-ion collisions: elliptic flow shows the quark–gluon plasma is an almost perfect fluid."
@@ -40,8 +41,11 @@ applications:
 frontiers:
   - Hydrodynamic EFTs with fluctuations; hydrodynamic attractors; fracton and dipole-conserving hydrodynamics.
   - Machine learning for turbulence closure; rigorous results on Euler blow-up (computer-assisted proofs).
-connections: [effective-field-theory, holography, statistical-mechanics, non-equilibrium, chaos, pde, nuclear-physics]
+connections: [hydrodynamics-symmetries-anomalies, effective-field-theory, holography, statistical-mechanics, non-equilibrium, chaos, pde, nuclear-physics]
 prerequisites: [classical-field-theory, thermodynamics]
+resources:
+  - "**Review:** P. Kovtun, *Lectures on hydrodynamic fluctuations in relativistic theories* ([Kovtun 2012](https://arxiv.org/abs/1205.5040)). Use it for learning relativistic hydrodynamics and its correlation functions."
+  - "**Review:** P. Romatschke, *New Developments in Relativistic Viscous Hydrodynamics* ([Romatschke 2009](https://arxiv.org/abs/0902.3663)). Use it for second-order hydrodynamics and its use in heavy-ion collisions."
 cards:
   - q: In modern language, what is hydrodynamics?
     a: The effective theory of conserved currents organized as a derivative expansion around local thermal equilibrium.

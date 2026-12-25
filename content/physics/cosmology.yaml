@@ -43,6 +43,8 @@ prerequisites: [general-relativity]
 resources:
   - "Baumann, *Cosmology* (2022)"
   - "Weinberg, *Cosmology*"
+  - "**Review:** D. Baumann, *TASI Lectures on Inflation* ([Baumann 2009](https://arxiv.org/abs/0907.5424)). Use it for learning inflation and primordial perturbations."
+  - "**Review:** Abdalla, Franco Abellán, Aboubrahim, Agnello et al., *Cosmology Intertwined: A Review of the Particle Physics, Astrophysics, and Cosmology Associated with the Cosmological Tensions and Anomalies* ([Abdalla et al. 2022](https://arxiv.org/abs/2203.06142)). Use it for the current tensions, H0 and S8 among them."
 cards:
   - q: What are the approximate energy fractions in ΛCDM today?
     a: ~68% dark energy, ~27% cold dark matter, ~5% ordinary matter.

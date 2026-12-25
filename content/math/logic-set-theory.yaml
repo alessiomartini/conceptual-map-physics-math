@@ -40,6 +40,7 @@ connections: [category-theory, computational-complexity, information-theory]
 resources:
   - "Enderton, *A Mathematical Introduction to Logic*"
   - "Kunen, *Set Theory*"
+  - "**Review:** Feferman, Friedman, Maddy, Steel, *Does Mathematics Need New Axioms?* ([Feferman et al. 2000](https://doi.org/10.2307/420965)). Use it for the disagreement about axioms beyond ZFC."
 cards:
   - q: State Gödel's first incompleteness theorem.
     a: Any consistent, effectively axiomatized theory containing basic arithmetic has true statements it cannot prove.

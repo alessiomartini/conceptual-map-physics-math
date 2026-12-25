@@ -45,6 +45,7 @@ resources:
   - "Carroll, *Spacetime and Geometry*"
   - "Wald, *General Relativity*"
   - "Misner, Thorne, Wheeler, *Gravitation*"
+  - "**Review:** C. M. Will, *The Confrontation between General Relativity and Experiment* ([Will 2014](https://arxiv.org/abs/1403.7377)). Use it for which experimental tests constrain general relativity."
 cards:
   - q: Write Einstein's field equations with cosmological constant.
     a: $G_{\mu\nu} + \Lambda g_{\mu\nu} = 8\pi G\, T_{\mu\nu}/c^4$

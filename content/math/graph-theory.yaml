@@ -34,6 +34,8 @@ applications:
 frontiers:
   - Graph limits (graphons); structural graph theory; spectral methods in learning.
 connections: [combinatorics, networks, computational-complexity, linear-algebra, topology]
+resources:
+  - "**Review:** Hoory, Linial, Wigderson, *Expander graphs and their applications* ([Hoory et al. 2006](https://doi.org/10.1090/S0273-0979-06-01126-8)). Use it for expanders and their uses in computer science and mathematics."
 cards:
   - q: State the max-flow min-cut theorem.
     a: In a flow network, the maximum flow from source to sink equals the minimum capacity of a cut separating them.

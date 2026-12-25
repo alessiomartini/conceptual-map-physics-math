@@ -49,6 +49,7 @@ resources:
   - "Wasserman, *All of Statistics*"
   - "Gelman et al., *Bayesian Data Analysis*"
   - "Hastie, Tibshirani & Friedman, *The Elements of Statistical Learning*"
+  - "**Review:** A. Gelman, C. R. Shalizi, *Philosophy and the practice of Bayesian statistics* ([Gelman–Shalizi 2010](https://arxiv.org/abs/1006.3868)). Use it for what Bayesian inference does and how to check models."
 cards:
   - q: State the Cramér–Rao bound.
     a: For an unbiased estimator $\hat\theta$, $\mathrm{Var}(\hat\theta) \ge 1/I(\theta)$, with $I$ the Fisher information.

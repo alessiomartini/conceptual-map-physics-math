@@ -38,6 +38,9 @@ frontiers:
   - EFT-hedron and positivity; swampland constraints from quantum gravity; UV/IR mixing challenges to naturalness.
 connections: [renormalization, qft, standard-model, general-relativity, quantum-gravity, hydrodynamics, condensed-matter, string-theory]
 prerequisites: [qft, renormalization]
+resources:
+  - "**Review:** A. V. Manohar, *Introduction to Effective Field Theories* ([Manohar 2018](https://arxiv.org/abs/1804.05863)). Use it for learning matching, running and power counting."
+  - "**Review:** Baumgart, Bishara, Brauner, Brod et al., *Snowmass Theory Frontier: Effective Field Theory* ([Baumgart et al. 2022](https://arxiv.org/abs/2210.03199)). Use it for where EFT methods are being used now."
 cards:
   - q: What does the decoupling theorem say?
     a: Heavy particles of mass $M$ affect low-energy physics only through renormalization of couplings and operators suppressed by powers of $1/M$.

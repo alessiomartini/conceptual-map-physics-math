@@ -40,6 +40,9 @@ frontiers:
   - Reconstructions of quantum theory from information-theoretic axioms; Wigner's friend no-go theorems.
 connections: [quantum-mechanics, quantum-information, quantum-gravity, probability-theory]
 prerequisites: [quantum-mechanics]
+resources:
+  - "**Review:** M. Schlosshauer, *Decoherence, the measurement problem, and interpretations of quantum mechanics* ([Schlosshauer 2003](https://arxiv.org/abs/quant-ph/0312059)). Use it for what decoherence does and does not solve."
+  - "**Review:** Brunner, Cavalcanti, Pironio, Scarani, Wehner, *Bell nonlocality* ([Brunner et al. 2013](https://arxiv.org/abs/1303.2849)). Use it for Bell inequalities and their uses."
 cards:
   - q: What is the measurement problem?
     a: Unitary evolution produces superpositions of pointer states, yet measurements yield single definite outcomes; the theory does not say when or how this happens.

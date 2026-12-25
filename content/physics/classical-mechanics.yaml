@@ -51,6 +51,7 @@ resources:
   - "Landau & Lifshitz, *Mechanics* (Vol. 1)"
   - "Arnold, *Mathematical Methods of Classical Mechanics*"
   - "Goldstein, *Classical Mechanics*"
+  - "**Review:** J. E. Marsden, A. Weinstein, *Comments on the history, theory, and applications of symplectic reduction* ([Marsden–Weinstein 2001](https://doi.org/10.1007/978-3-0348-8364-1_1)). Use it for how symmetry reduces a mechanical system."
 cards:
   - q: What does Noether's theorem state?
     a: Every continuous (differentiable) symmetry of the action corresponds to a conserved current/quantity.

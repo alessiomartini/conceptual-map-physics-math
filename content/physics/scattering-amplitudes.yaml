@@ -38,6 +38,9 @@ frontiers:
   - Amplitudes for gravitational waves (scattering-to-bound maps); cosmological correlators and the cosmological bootstrap; surfaceology and kinematic-space geometries for non-supersymmetric theories.
 connections: [qft, gauge-theory, string-theory, effective-field-theory, general-relativity, integrability, algebraic-geometry]
 prerequisites: [qft]
+resources:
+  - "**Review:** H. Elvang, Y.-t. Huang, *Scattering Amplitudes* ([Elvang–Huang 2013](https://arxiv.org/abs/1308.1697)). Use it for learning on-shell methods from the start."
+  - "**Review:** Travaglini, Brandhuber, Dorey, McLoughlin et al., *The SAGEX Review on Scattering Amplitudes* ([Travaglini et al. 2022](https://arxiv.org/abs/2203.13011)). Use it for a survey of the modern subfields."
 cards:
   - q: What is the Parke–Taylor formula?
     a: "The tree-level MHV n-gluon amplitude is $\\frac{\\langle ij\\rangle^4}{\\langle 12\\rangle\\langle 23\\rangle\\cdots\\langle n1\\rangle}$ (times couplings and momentum conservation)."

@@ -38,6 +38,7 @@ connections: [linear-algebra, lie-theory, number-theory, algebraic-geometry, sym
 resources:
   - "Dummit & Foote, *Abstract Algebra*"
   - "Artin, *Algebra*"
+  - "**Review:** R. Solomon, *A brief history of the classification of the finite simple groups* ([Solomon 2001](https://doi.org/10.1090/S0273-0979-01-00909-0)). Use it for the story and structure of the classification."
 cards:
   - q: Why is the general quintic not solvable by radicals?
     a: Its Galois group $S_5$ is not solvable ($A_5$ is simple and non-abelian).

@@ -38,6 +38,8 @@ frontiers:
 connections: [ode, sde, functional-analysis, real-analysis, differential-geometry, hydrodynamics, general-relativity, numerical-analysis, stochastic-processes]
 resources:
   - "Evans, *Partial Differential Equations*"
+  - "**Review:** H. Brezis, F. Browder, *Partial Differential Equations in the 20th Century* ([Brezis–Browder 1998](https://doi.org/10.1006/aima.1997.1713)). Use it for the historical overview of the field."
+  - "**Review:** S. Klainerman, *PDE as a Unified Subject* ([Klainerman 2010](https://doi.org/10.1007/978-3-0346-0422-2_10)). Use it for what holds the different equations together."
 cards:
   - q: What are the three classical types of second-order linear PDE and their prototypes?
     a: Elliptic (Laplace), parabolic (heat), hyperbolic (wave).

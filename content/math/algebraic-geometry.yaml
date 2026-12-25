@@ -39,6 +39,7 @@ prerequisites: [group-theory]
 resources:
   - "Hartshorne, *Algebraic Geometry*"
   - "Vakil, *The Rising Sea* (free online)"
+  - "**Review:** J. Dieudonné, *The Historical Development of Algebraic Geometry* ([Dieudonné 1972](https://doi.org/10.2307/2317664)). Use it for the historical route up to modern methods."
 cards:
   - q: What does Hilbert's Nullstellensatz state?
     a: Over an algebraically closed field, radical ideals correspond bijectively to affine varieties ($I(V(J)) = \sqrt{J}$).

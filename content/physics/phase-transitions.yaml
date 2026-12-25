@@ -38,6 +38,8 @@ frontiers:
   - Measurement-induced phase transitions in monitored quantum circuits; transitions between topological orders; fuzzy-sphere numerics of 3D CFTs.
 connections: [statistical-mechanics, renormalization, cft, condensed-matter, topological-phases, symmetries, non-equilibrium, networks]
 prerequisites: [statistical-mechanics]
+resources:
+  - "**Review:** A. Pelissetto, E. Vicari, *Critical Phenomena and Renormalization-Group Theory* ([Pelissetto–Vicari 2000](https://arxiv.org/abs/cond-mat/0012164)). Use it for looking up critical exponents and universality classes."
 cards:
   - q: What is the Mermin–Wagner theorem?
     a: Continuous symmetries cannot be spontaneously broken at finite temperature in $d \le 2$ with short-range interactions.

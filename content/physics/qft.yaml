@@ -57,6 +57,7 @@ resources:
   - "Schwartz, *Quantum Field Theory and the Standard Model*"
   - "Weinberg, *The Quantum Theory of Fields* (3 vols)"
   - "Tong, *Lectures on Quantum Field Theory* (free online)"
+  - "**Review:** Craig, Csáki, El-Khadra, Bern et al., *Snowmass Theory Frontier Report* ([Craig et al. 2022](https://arxiv.org/abs/2211.05772)). Use it for an overview of current directions in quantum field theory and theoretical high-energy physics."
 cards:
   - q: Why does combining quantum mechanics with special relativity require fields?
     a: Relativistic energies allow particle creation and causality requires local commuting observables; fields provide local operators and variable particle number.

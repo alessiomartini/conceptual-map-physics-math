@@ -46,6 +46,7 @@ resources:
   - "Vallis, *Atmospheric and Oceanic Fluid Dynamics*"
   - "Pierrehumbert, *Principles of Planetary Climate*"
   - "Stein & Wysession, *An Introduction to Seismology, Earthquakes, and Earth Structure*"
+  - "**Review:** M. Ghil, V. Lucarini, *The Physics of Climate Variability and Climate Change* ([Ghil–Lucarini 2019](https://arxiv.org/abs/1910.00583)). Use it for climate as a forced nonlinear system."
 cards:
   - q: How was the solid inner core discovered?
     a: Inge Lehmann (1936) explained weak P-wave arrivals inside the core's shadow zone by a solid inner core.

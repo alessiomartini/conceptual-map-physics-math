@@ -37,6 +37,9 @@ applications:
 frontiers:
   - Spectral form factor and ramp in many-body chaos and black holes; free probability in deep learning; heavy-tailed RMT.
 connections: [chaos, quantum-mechanics, number-theory, probability-theory, holography, condensed-matter, statistical-mechanics, econophysics]
+resources:
+  - "**Review:** Guhr, Müller-Groeling, Weidenmüller, *Random Matrix Theories in Quantum Physics: Common Concepts* ([Guhr et al. 1997](https://arxiv.org/abs/cond-mat/9707301)). Use it for the broad view of random matrices in physics."
+  - "**Review:** C. W. J. Beenakker, *Random-Matrix Theory of Quantum Transport* ([Beenakker 1996](https://arxiv.org/abs/cond-mat/9612179)). Use it for mesoscopic transport."
 cards:
   - q: What is the Wigner semicircle law?
     a: The eigenvalue density of large Wigner matrices (properly normalized) converges to $\rho(x) = \frac{1}{2\pi}\sqrt{4-x^2}$.

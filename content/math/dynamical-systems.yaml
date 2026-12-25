@@ -38,6 +38,7 @@ connections: [stability, ode, chaos, classical-mechanics, probability-theory, nu
 resources:
   - "Strogatz, *Nonlinear Dynamics and Chaos*"
   - "Katok & Hasselblatt, *Introduction to the Modern Theory of Dynamical Systems*"
+  - "**Review:** S. Smale, *Differentiable dynamical systems* ([Smale 1967](https://doi.org/10.1090/S0002-9904-1967-11798-1)). Use it for the classic survey that set the programme on hyperbolic dynamics."
 cards:
   - q: What does the Poincaré–Bendixson theorem imply?
     a: Bounded trajectories of planar continuous flows approach fixed points or periodic orbits — no chaos in 2D autonomous ODEs.

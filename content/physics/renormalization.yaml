@@ -41,8 +41,9 @@ frontiers:
 connections: [qft, effective-field-theory, phase-transitions, cft, statistical-mechanics, standard-model]
 prerequisites: [qft, statistical-mechanics]
 resources:
-  - "Wilson & Kogut, *The renormalization group and the ε expansion* (1974) ([Wilson–Kogut 1974](https://doi.org/10.1016/0370-1573%2874%2990023-4))"
   - "Cardy, *Scaling and Renormalization in Statistical Physics*"
+  - "**Review:** Wilson, Kogut, *The renormalization group and the ε expansion* ([Wilson–Kogut 1974](https://doi.org/10.1016/0370-1573%2874%2990023-4)). Use it for the classic account of Wilson's renormalization group."
+  - "**Review:** B. Delamotte, *A hint of renormalization* ([Delamotte 2002](https://arxiv.org/abs/hep-th/0212049)). Use it for a first contact with renormalization on simple examples."
 cards:
   - q: What is a relevant operator in Wilsonian RG?
     a: An operator whose coupling grows towards the IR at a fixed point (scaling dimension $\Delta < d$); it must be tuned to reach the critical point.

@@ -37,6 +37,7 @@ connections: [probability-theory, thermodynamics, statistical-mechanics, quantum
 resources:
   - "Cover & Thomas, *Elements of Information Theory*"
   - "MacKay, *Information Theory, Inference, and Learning Algorithms* (free online)"
+  - "**Review:** S. Verdú, *Fifty years of Shannon theory* ([Verdú 1998](https://doi.org/10.1109/18.720531)). Use it for the survey of the theorems that grew from Shannon."
 cards:
   - q: Define the Kullback–Leibler divergence.
     a: $D(P\|Q) = \sum_x P(x)\log\frac{P(x)}{Q(x)} \ge 0$, zero iff P = Q; not symmetric.

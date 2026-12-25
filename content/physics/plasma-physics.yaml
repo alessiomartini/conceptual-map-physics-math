@@ -21,6 +21,7 @@ key_results:
   - "Debye screening; plasma frequency; Landau damping (collisionless damping, Landau 1946)."
   - "Magnetohydrodynamics; Alfvén waves (Nobel 1970); magnetic reconnection. ([Alfvén 1942](https://doi.org/10.1038/150405d0))"
   - "Lawson criterion for fusion ignition. ([Lawson 1957](https://doi.org/10.1088/0370-1301/70/1/303))"
+  - "Relativistic magnetohydrodynamics can be derived from the conservation of magnetic flux, a $1$-form symmetry ([[hydrodynamics-symmetries-anomalies]])."
 experiments:
   - "National Ignition Facility achieved target gain > 1 (Dec 2022); JET and tokamak records; Parker Solar Probe."
 limits:
@@ -29,7 +30,9 @@ applications:
   - Fusion energy (ITER, stellarators, private ventures), semiconductor etching, space weather forecasting.
 frontiers:
   - High-field compact tokamaks with HTS magnets; stellarator optimization (W7-X); AI control of plasmas.
-connections: [electromagnetism, hydrodynamics, astrophysics, non-equilibrium]
+connections: [hydrodynamics-symmetries-anomalies, electromagnetism, hydrodynamics, astrophysics, non-equilibrium]
+resources:
+  - "**Review:** E. G. Zweibel, M. Yamada, *Magnetic Reconnection in Astrophysical and Laboratory Plasmas* ([Zweibel–Yamada 2009](https://doi.org/10.1146/annurev-astro-082708-101726)). Use it for reconnection."
 cards:
   - q: What is Landau damping?
     a: Collisionless damping of plasma waves due to resonant energy exchange with particles moving near the phase velocity.

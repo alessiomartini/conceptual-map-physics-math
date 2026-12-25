@@ -41,6 +41,8 @@ frontiers:
   - Future colliders (FCC-ee, CEPC, muon collider) under discussion.
 connections: [gauge-theory, qft, beyond-standard-model, effective-field-theory, symmetries, cosmology, nuclear-physics, lattice-field-theory]
 prerequisites: [qft, gauge-theory]
+resources:
+  - "**Review:** Dawson, Meade, Ojalvo, Vernieri et al., *Report of the Topical Group on Higgs Physics for Snowmass 2021: The Case for Precision Higgs Physics* ([Dawson et al. 2022](https://arxiv.org/abs/2209.07510)). Use it for what precision Higgs measurements can still test (Snowmass 2021)."
 cards:
   - q: What is the gauge group of the Standard Model?
     a: $SU(3)_c \times SU(2)_L \times U(1)_Y$ (modulo a discrete quotient).

@@ -38,6 +38,7 @@ connections: [statistics, real-analysis, stochastic-processes, statistical-mecha
 resources:
   - "Durrett, *Probability: Theory and Examples* (free online)"
   - "Vershynin, *High-Dimensional Probability* (free online)"
+  - "**Review:** P. Diaconis, *The Markov chain Monte Carlo revolution* ([Diaconis 2008](https://doi.org/10.1090/S0273-0979-08-01238-X)). Use it for how Markov chain theory is used in applications."
 cards:
   - q: State the central limit theorem.
     a: For i.i.d. variables with finite variance σ², $(S_n - n\mu)/(\sigma\sqrt n) \to \mathcal{N}(0,1)$ in distribution.

@@ -45,6 +45,8 @@ prerequisites: [classical-mechanics, linear-algebra]
 resources:
   - "Sakurai & Napolitano, *Modern Quantum Mechanics*"
   - "Weinberg, *Lectures on Quantum Mechanics*"
+  - "**Review:** W. H. Zurek, *Decoherence, einselection, and the quantum origins of the classical* ([Zurek 2001](https://arxiv.org/abs/quant-ph/0105127)). Use it for how classical behaviour arises from quantum mechanics."
+  - "**Review:** L. E. Ballentine, *The Statistical Interpretation of Quantum Mechanics* ([Ballentine 1970](https://doi.org/10.1103/RevModPhys.42.358)). Use it for the statistical reading of the wave function, an older and debated position."
 cards:
   - q: State the Born rule.
     a: The probability of outcome $a$ when measuring an observable in state $|\psi\rangle$ is $|\langle a|\psi\rangle|^2$ (for non-degenerate $a$).

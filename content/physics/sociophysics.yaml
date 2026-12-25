@@ -31,6 +31,8 @@ applications:
 frontiers:
   - Echo chambers and algorithmic feedback; higher-order social interactions; computational social science with large-scale data and LLM agents.
 connections: [complex-systems, networks, statistical-mechanics, econophysics, phase-transitions]
+resources:
+  - "**Review:** Castellano, Fortunato, Loreto, *Statistical physics of social dynamics* ([Castellano et al. 2007](https://arxiv.org/abs/0710.3256)). Use it for opinion, language and crowd models."
 cards:
   - q: What does Schelling's segregation model show?
     a: Even mild individual preferences for similar neighbours lead to strong macroscopic segregation.

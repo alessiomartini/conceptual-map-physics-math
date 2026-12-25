@@ -40,6 +40,8 @@ connections: [graph-theory, complex-systems, phase-transitions, sociophysics, ec
 resources:
   - "Barabási, *Network Science* (free online)"
   - "Newman, *Networks*"
+  - "**Review:** R. Albert, A.-L. Barabási, *Statistical mechanics of complex networks* ([Albert–Barabási 2001](https://arxiv.org/abs/cond-mat/0106096)). Use it for network models and scale-free behaviour."
+  - "**Review:** M. E. J. Newman, *The structure and function of complex networks* ([Newman 2003](https://arxiv.org/abs/cond-mat/0303516)). Use it for the wider survey of network structure and processes."
 cards:
   - q: At what mean degree does a giant component appear in an Erdős–Rényi graph?
     a: At mean degree $\langle k\rangle = 1$ (percolation transition).

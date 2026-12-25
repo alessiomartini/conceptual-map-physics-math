@@ -39,6 +39,7 @@ connections: [stochastic-processes, random-matrix-theory, complex-systems, netwo
 resources:
   - "Bouchaud & Potters, *Theory of Financial Risk and Derivative Pricing*"
   - "Bouchaud, Bonart, Donier, Gould, *Trades, Quotes and Prices*"
+  - "**Review:** Chakraborti, Muni Toke, Patriarca, Abergel, *Econophysics: Empirical facts and agent-based models* ([Chakraborti et al. 2009](https://arxiv.org/abs/0909.1974)). Use it for stylized facts of markets and agent models."
 cards:
   - q: Name three stylized facts of asset returns.
     a: Heavy-tailed distributions (tail exponent ≈ 3), volatility clustering (long memory in |r|), and near-zero linear autocorrelation of returns.

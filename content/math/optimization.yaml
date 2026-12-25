@@ -36,6 +36,7 @@ frontiers:
 connections: [computational-complexity, numerical-analysis, linear-algebra, cft, econophysics]
 resources:
   - "Boyd & Vandenberghe, *Convex Optimization* (free online)"
+  - "**Review:** Bottou, Curtis, Nocedal, *Optimization Methods for Large-Scale Machine Learning* ([Bottou et al. 2016](https://arxiv.org/abs/1606.04838)). Use it for stochastic gradient methods and why they are used."
 cards:
   - q: What are the KKT conditions?
     a: First-order optimality conditions with inequality constraints — stationarity, primal and dual feasibility, complementary slackness.

@@ -43,6 +43,8 @@ resources:
   - "Hartman, *Lectures on Quantum Gravity and Black Holes* (Cornell notes)"
   - "Harlow, *Jerusalem lectures on black holes and quantum information* (2014) ([Harlow 2014](https://arxiv.org/abs/1409.1231))"
   - "Ammon & Erdmenger, *Gauge/Gravity Duality*"
+  - "**Review:** Aharony, Gubser, Maldacena, Ooguri, Oz, *Large N Field Theories, String Theory and Gravity* ([Aharony et al. 1999](https://arxiv.org/abs/hep-th/9905111)). Use it for the classic reference on AdS/CFT."
+  - "**Review:** Hartnoll, Lucas, Sachdev, *Holographic quantum matter* ([Hartnoll et al. 2016](https://arxiv.org/abs/1612.07324)). Use it for applications of holography to condensed matter."
 cards:
   - q: What is the original AdS/CFT duality?
     a: Type IIB string theory on AdS₅×S⁵ ≡ 4D N=4 SU(N) super-Yang–Mills, with $g_s \sim g^2_{YM}$ and $L^4/\alpha'^2 = \lambda = g^2_{YM}N$.

@@ -35,6 +35,9 @@ applications:
 frontiers:
   - Quantum simulation of lattice gauge theories; machine-learned samplers (normalizing flows); tensor networks to avoid the sign problem.
 connections: [qft, gauge-theory, standard-model, quantum-information, statistical-mechanics, nuclear-physics, numerical-analysis]
+resources:
+  - "**Review:** FLAG: Aoki, Blum, Colangelo, Collins et al., *FLAG Review 2021* ([Aoki et al. 2021](https://arxiv.org/abs/2111.09849)). Use it for looking up vetted lattice results for low-energy quantities."
+  - "**Review:** Davoudi, Neil, Bauer, Bhattacharya et al., *Report of the Snowmass 2021 Topical Group on Lattice Gauge Theory* ([Davoudi et al. 2022](https://arxiv.org/abs/2209.10758)). Use it for the computational programme and open problems of lattice field theory."
 cards:
   - q: What is the fermion sign problem?
     a: When the Euclidean weight is not positive (e.g. finite baryon density), Monte Carlo importance sampling fails and cancellations grow exponentially with volume.

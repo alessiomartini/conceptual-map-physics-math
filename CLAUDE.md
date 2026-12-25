@@ -30,6 +30,8 @@ Read `README.md` first (philosophy, schema, commands). Content and code are in E
 - Original papers: append `([Author Year](https://arxiv.org/abs/ID or https://doi.org/DOI))` to the milestone item.
   Only add identifiers verified against the arXiv / Crossref APIs (titles and years checked); never from memory alone.
   Encode `(`, `)`, `<`, `>` in DOI URLs (%28 %29 %3C %3E) or the inline-link regex breaks.
+- Review papers per field (1–2) go in `resources:` as `**Review:** authors, *title* ([label](url)). Use it for …`;
+  same id verification, and say only what it is for (no summary of the paper).
 - Quote YAML items containing `": "` or starting with `* [ { \``. LaTeX: `$...$`; links `[[id]]`.
 - After content edits: `make`, then check pages in the browser (MathJax errors show as red).
 - Bump nothing for cache-busting: the site is a single self-contained HTML file.
