@@ -42,7 +42,8 @@ connections: [renormalization, phase-transitions, holography, string-theory, qft
 prerequisites: [qft, renormalization]
 resources:
   - "Di Francesco, Mathieu, Sénéchal, *Conformal Field Theory*"
-  - "Poland, Rychkov, Vichi, *The conformal bootstrap* (RMP 2019)"
+  - "**Review:** Poland, Rychkov, Vichi, *The Conformal Bootstrap: Theory, Numerical Techniques, and Applications* ([Poland et al. 2018](https://arxiv.org/abs/1805.04405)). Use it for the reference for the conformal bootstrap."
+  - "**Review:** D. Poland, D. Simmons-Duffin, *Snowmass White Paper: The Numerical Conformal Bootstrap* ([Poland–Simmons-Duffin 2022](https://arxiv.org/abs/2203.08117)). Use it for a short status and outlook of the numerical bootstrap."
 cards:
   - q: What data defines a CFT (locally)?
     a: The spectrum of primary operators (dimensions and spins) and their OPE coefficients, subject to crossing symmetry.

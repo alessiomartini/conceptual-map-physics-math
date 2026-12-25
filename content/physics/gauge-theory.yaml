@@ -39,6 +39,8 @@ frontiers:
   - Generalized (higher-form, non-invertible) symmetries diagnosing confinement; IR phases of QCD-like theories; dualities in 3D.
 connections: [qft, standard-model, differential-geometry, lie-theory, symmetries, lattice-field-theory, string-theory, topology, electromagnetism]
 prerequisites: [qft, lie-theory]
+resources:
+  - "**Review:** J. Greensite, *The Confinement Problem in Lattice Gauge Theory* ([Greensite 2003](https://arxiv.org/abs/hep-lat/0301023)). Use it for the competing explanations of confinement."
 cards:
   - q: Geometrically, what is a gauge field?
     a: A connection on a principal $G$-bundle; its curvature is the field strength $F = dA + A\wedge A$.

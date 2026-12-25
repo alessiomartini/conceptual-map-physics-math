@@ -45,8 +45,8 @@ frontiers:
 connections: [beyond-standard-model, standard-model, qft, string-theory, gauge-theory, lie-theory, holography, symmetries, exp-higgs, tqft]
 prerequisites: [qft]
 resources:
-  - "Martin, *A Supersymmetry Primer* (arXiv:hep-ph/9709356)"
   - "Wess & Bagger, *Supersymmetry and Supergravity*"
+  - "**Review:** S. P. Martin, *A Supersymmetry Primer* ([Martin 1997](https://arxiv.org/abs/hep-ph/9709356)). Use it for learning supersymmetric model building."
 cards:
   - q: How does supersymmetry evade the Coleman–Mandula theorem?
     a: Its generators are fermionic (anticommute), which the theorem does not cover; Haag–Łopuszański–Sohnius showed SUSY is the unique such extension.
