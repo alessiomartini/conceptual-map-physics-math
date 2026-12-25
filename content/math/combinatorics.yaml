@@ -33,6 +33,8 @@ applications:
 frontiers:
   - Additive combinatorics; random graphs and thresholds; combinatorial approaches with computer and AI assistance.
 connections: [graph-theory, probability-theory, number-theory, computational-complexity, statistical-mechanics]
+resources:
+  - "**Review:** R. P. Stanley, *Log-Concave and Unimodal Sequences in Algebra, Combinatorics, and Geometry* ([Stanley 1989](https://doi.org/10.1111/j.1749-6632.1989.tb16434.x)). Use it for methods from algebra and geometry for counting problems."
 cards:
   - q: What does Ramsey's theorem guarantee?
     a: For any k, l, every sufficiently large complete graph 2-coloured contains a red $K_k$ or blue $K_l$; e.g. $R(3,3) = 6$.

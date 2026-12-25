@@ -38,6 +38,7 @@ frontiers:
 connections: [group-theory, algebraic-geometry, complex-analysis, random-matrix-theory, lie-theory]
 resources:
   - "Ireland & Rosen, *A Classical Introduction to Modern Number Theory*"
+  - "**Review:** S. Gelbart, *An elementary introduction to the Langlands program* ([Gelbart 1984](https://doi.org/10.1090/S0273-0979-1984-15237-6)). Use it for an entry point to the Langlands programme."
 cards:
   - q: State the prime number theorem.
     a: The number of primes up to x satisfies $\pi(x) \sim x/\ln x$.
