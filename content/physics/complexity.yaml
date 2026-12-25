@@ -37,6 +37,9 @@ applications:
 frontiers:
   - Complexity in holography; pseudorandom quantum states and the hardness of the AdS/CFT dictionary; complexity of learning.
 connections: [computational-complexity, information-theory, quantum-information, holography, chaos, complex-systems]
+resources:
+  - "**Review:** S. Aaronson, *The Complexity of Quantum States and Transformations: From Quantum Money to Black Holes* ([Aaronson 2016](https://arxiv.org/abs/1607.05256)). Use it for complexity of states and unitaries."
+  - "**Review:** L. Susskind, *Three Lectures on Complexity and Black Holes* ([Susskind 2018](https://arxiv.org/abs/1810.11563)). Use it for the complexity conjectures in holography."
 cards:
   - q: Is Kolmogorov complexity computable?
     a: No — there is no algorithm that computes the shortest description length of an arbitrary string.

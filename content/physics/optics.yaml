@@ -45,6 +45,7 @@ resources:
   - "Hecht, *Optics*"
   - "Saleh & Teich, *Fundamentals of Photonics*"
   - "Loudon, *The Quantum Theory of Light*"
+  - "**Review:** Aspelmeyer, Kippenberg, Marquardt, *Cavity Optomechanics* ([Aspelmeyer et al. 2013](https://arxiv.org/abs/1303.0733)). Use it for light coupled to mechanical motion (one active area, not all of optics)."
 cards:
   - q: What is the Abbe diffraction limit?
     a: The smallest resolvable distance in far-field imaging is about $\lambda/(2\,\mathrm{NA})$.

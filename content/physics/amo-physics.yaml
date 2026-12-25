@@ -36,6 +36,9 @@ applications:
 frontiers:
   - Nuclear clock with thorium-229 (2024); redefinition of the SI second with optical clocks; tweezer arrays with thousands of atoms; tests of new physics with clocks.
 connections: [optics, quantum-mechanics, quantum-information, electromagnetism, condensed-matter, beyond-standard-model]
+resources:
+  - "**Review:** Bloch, Dalibard, Zwerger, *Many-Body Physics with Ultracold Gases* ([Bloch et al. 2007](https://arxiv.org/abs/0704.3011)). Use it for quantum simulation with cold atoms."
+  - "**Review:** Safronova, Budker, DeMille, Jackson Kimball, Derevianko, Clark, *Search for New Physics with Atoms and Molecules* ([Safronova et al. 2017](https://arxiv.org/abs/1710.01833)). Use it for precision tests of fundamental physics."
 cards:
   - q: What made Bose–Einstein condensation of atoms possible in 1995?
     a: Laser cooling followed by evaporative cooling in magnetic traps to ~100 nK (Cornell, Wieman, Ketterle).
