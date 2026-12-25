@@ -43,6 +43,9 @@ frontiers:
   - Machine learning for turbulence closure; rigorous results on Euler blow-up (computer-assisted proofs).
 connections: [hydrodynamics-symmetries-anomalies, effective-field-theory, holography, statistical-mechanics, non-equilibrium, chaos, pde, nuclear-physics]
 prerequisites: [classical-field-theory, thermodynamics]
+resources:
+  - "**Review:** P. Kovtun, *Lectures on hydrodynamic fluctuations in relativistic theories* ([Kovtun 2012](https://arxiv.org/abs/1205.5040)). Use it for learning relativistic hydrodynamics and its correlation functions."
+  - "**Review:** P. Romatschke, *New Developments in Relativistic Viscous Hydrodynamics* ([Romatschke 2009](https://arxiv.org/abs/0902.3663)). Use it for second-order hydrodynamics and its use in heavy-ion collisions."
 cards:
   - q: In modern language, what is hydrodynamics?
     a: The effective theory of conserved currents organized as a derivative expansion around local thermal equilibrium.

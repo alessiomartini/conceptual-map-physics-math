@@ -37,6 +37,8 @@ applications:
 frontiers:
   - "Quantum thermodynamics (resource theories, quantum heat engines), stochastic thermodynamics, thermodynamics of computation and of black holes."
 connections: [statistical-mechanics, black-holes, quantum-information, non-equilibrium]
+resources:
+  - "**Review:** E. H. Lieb, J. Yngvason, *The Physics and Mathematics of the Second Law of Thermodynamics* ([Lieb–Yngvason 1997](https://arxiv.org/abs/cond-mat/9708200)). Use it for the axiomatic derivation of entropy and the second law."
 cards:
   - q: State the second law in terms of entropy.
     a: The entropy of an isolated system never decreases.

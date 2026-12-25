@@ -48,6 +48,8 @@ frontiers:
   - Active matter, non-reciprocal interactions and phase transitions; stochastic thermodynamics of computation; prethermalization and Floquet engineering.
 connections: [soft-matter, statistical-mechanics, thermodynamics, hydrodynamics, phase-transitions, complex-systems, stochastic-processes, chaos, biophysics]
 prerequisites: [statistical-mechanics]
+resources:
+  - "**Review:** U. Seifert, *Stochastic thermodynamics, fluctuation theorems, and molecular machines* ([Seifert 2012](https://arxiv.org/abs/1205.4176)). Use it for the framework for small driven systems."
 cards:
   - q: State the Jarzynski equality.
     a: $\langle e^{-\beta W} \rangle = e^{-\beta \Delta F}$ for work done in arbitrary non-equilibrium driving between equilibrium states.
