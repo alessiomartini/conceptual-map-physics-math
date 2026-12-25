@@ -41,6 +41,7 @@ prerequisites: [classical-mechanics, quantum-mechanics, probability-theory]
 resources:
   - "Kardar, *Statistical Physics of Particles* and *of Fields*"
   - "Sethna, *Entropy, Order Parameters, and Complexity* (free online)"
+  - "**Review:** H. Touchette, *The large deviation approach to statistical mechanics* ([Touchette 2008](https://arxiv.org/abs/0804.0327)). Use it for reading equilibrium statistical mechanics as large deviation theory."
 cards:
   - q: What is the canonical partition function and how is free energy obtained from it?
     a: $Z = \mathrm{Tr}\, e^{-\beta H}$, and $F = -k_B T \ln Z$.

@@ -35,6 +35,9 @@ applications:
 frontiers:
   - JWST early massive galaxies; nanohertz gravitational-wave background (2023); fast radio bursts; exoplanet atmospheres; Rubin Observatory transient sky.
 connections: [general-relativity, cosmology, nuclear-physics, plasma-physics, black-holes, beyond-standard-model]
+resources:
+  - "**Review:** Mészáros, Fox, Hanna, Murase, *Multi-Messenger Astrophysics* ([Mészáros et al. 2019](https://arxiv.org/abs/1906.10212)). Use it for combining photons, neutrinos, cosmic rays and gravitational waves."
+  - "**Review:** Green, Ruderman, Safdi, Shelton et al., *Snowmass Theory Frontier: Astrophysics and Cosmology* ([Green et al. 2022](https://arxiv.org/abs/2209.06854)). Use it for using astrophysical data to probe fundamental physics."
 cards:
   - q: What is the Chandrasekhar limit?
     a: The maximum mass (~1.4 M☉) of a white dwarf supported by electron degeneracy pressure.

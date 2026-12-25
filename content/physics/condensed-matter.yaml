@@ -43,6 +43,7 @@ resources:
   - "Ashcroft & Mermin, *Solid State Physics*"
   - "Altland & Simons, *Condensed Matter Field Theory*"
   - "Anderson, *More is different* (Science 1972) ([Anderson 1972](https://doi.org/10.1126/science.177.4047.393))"
+  - "**Review:** Brauner, Hartnoll, Kovtun, Liu et al., *Snowmass White Paper: Effective Field Theories for Condensed Matter Systems* ([Brauner et al. 2022](https://arxiv.org/abs/2203.10110)). Use it for the link between condensed matter and field theory."
 cards:
   - q: What does Bloch's theorem state?
     a: Eigenstates in a periodic potential can be written $\psi_k(r) = e^{ik\cdot r}u_k(r)$ with $u_k$ periodic.

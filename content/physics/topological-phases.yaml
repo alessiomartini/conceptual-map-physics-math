@@ -39,6 +39,9 @@ frontiers:
   - Non-abelian anyons on quantum processors; fracton phases; topological phases in non-equilibrium (Floquet, time crystals); classification via higher categories.
 connections: [tqft, condensed-matter, symmetries, quantum-information, topology, category-theory, gauge-theory, phase-transitions]
 prerequisites: [condensed-matter]
+resources:
+  - "**Review:** M. Z. Hasan, C. L. Kane, *Topological Insulators* ([Hasan–Kane 2010](https://arxiv.org/abs/1002.3895)). Use it for topological band theory and its experiments."
+  - "**Review:** X.-G. Wen, *Zoo of quantum-topological phases of matter* ([Wen 2016](https://arxiv.org/abs/1610.03911)). Use it for how the different kinds of topological phases are classified."
 cards:
   - q: What topological invariant gives the integer quantum Hall conductance?
     a: The first Chern number of the occupied Bloch bands, $\sigma_{xy} = C\, e^2/h$ (TKNN).
