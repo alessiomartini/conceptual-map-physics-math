@@ -45,6 +45,9 @@ frontiers:
   - Tabletop tests of quantum nature of gravity.
 connections: [general-relativity, string-theory, holography, black-holes, effective-field-theory, quantum-information, cosmology, quantum-foundations]
 prerequisites: [general-relativity, qft]
+resources:
+  - "**Review:** S. Carlip, *Quantum Gravity: a Progress Report* ([Carlip 2001](https://arxiv.org/abs/gr-qc/0108040)). Use it for comparing the main approaches (dated)."
+  - "**Review:** Harlow, Kachru, Maldacena, Bah et al., *TF1 Snowmass Report: Quantum gravity, string theory, and black holes* ([Harlow et al. 2022](https://arxiv.org/abs/2210.01737)). Use it for the more recent state of quantum gravity within high-energy theory."
 cards:
   - q: What is the Planck energy?
     a: $E_P = \sqrt{\hbar c^5/G} \approx 1.2\times 10^{19}$ GeV.

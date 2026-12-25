@@ -44,6 +44,8 @@ resources:
   - "Polchinski, *String Theory* (2 vols)"
   - "Tong, *Lectures on String Theory* (free online)"
   - "Becker, Becker, Schwarz, *String Theory and M-Theory*"
+  - "**Review:** Gopakumar, Perlmutter, Pufu, Yin, *Snowmass White Paper: Bootstrapping String Theory* ([Gopakumar et al. 2022](https://arxiv.org/abs/2202.07163)). Use it for consistency-based approaches to string theory."
+  - "**Review:** Cvetič, Halverson, Shiu, Taylor, *Snowmass White Paper: String Theory and Particle Physics* ([Cvetič et al. 2022](https://arxiv.org/abs/2204.01742)). Use it for what string compactifications say about particle physics."
 cards:
   - q: Why does string theory necessarily include gravity?
     a: The closed-string spectrum always contains a massless spin-2 state, whose interactions reproduce GR at low energy.

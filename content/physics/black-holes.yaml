@@ -39,6 +39,9 @@ frontiers:
   - Microscopic understanding of the interior; black holes as quantum error-correcting codes; precision tests of Kerr with next-generation GW detectors.
 connections: [general-relativity, quantum-gravity, holography, thermodynamics, string-theory, quantum-information, astrophysics, chaos]
 prerequisites: [general-relativity, qft]
+resources:
+  - "**Review:** Almheiri, Hartman, Maldacena, Shaghoulian, Tajdini, *The entropy of Hawking radiation* ([Almheiri et al. 2020](https://arxiv.org/abs/2006.06872)). Use it for the island computations of the Page curve."
+  - "**Review:** Bousso, Dong, Engelhardt, Faulkner et al., *Snowmass White Paper: Quantum Aspects of Black Holes and the Emergence of Spacetime* ([Bousso et al. 2022](https://arxiv.org/abs/2201.03096)). Use it for the open questions on information and emergent spacetime."
 cards:
   - q: What is the Hawking temperature of a Schwarzschild black hole?
     a: $T_H = \dfrac{\hbar c^3}{8\pi G M k_B}$ (≈ 60 nK for a solar mass).
