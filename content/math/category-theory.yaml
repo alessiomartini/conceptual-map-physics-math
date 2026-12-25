@@ -38,6 +38,7 @@ connections: [logic-set-theory, topology, algebraic-geometry, group-theory, symm
 resources:
   - "Riehl, *Category Theory in Context* (free online)"
   - "Mac Lane, *Categories for the Working Mathematician*"
+  - "**Review:** J. C. Baez, M. Stay, *Physics, Topology, Logic and Computation: A Rosetta Stone* ([Baez–Stay 2009](https://arxiv.org/abs/0903.0340)). Use it for how one categorical language connects these subjects."
 cards:
   - q: State the Yoneda lemma.
     a: 'For a functor $F: C^{op} \to \mathbf{Set}$, natural transformations $\mathrm{Hom}(-,A) \Rightarrow F$ correspond bijectively to elements of $F(A)$; hence $A \mapsto \mathrm{Hom}(-,A)$ is fully faithful.'

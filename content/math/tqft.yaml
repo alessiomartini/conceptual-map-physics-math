@@ -44,6 +44,7 @@ resources:
   - "Atiyah, *Topological quantum field theories*, Publ. Math. IHÉS 68 (1988) ([Atiyah 1988](https://doi.org/10.1007/BF02698547))"
   - "Witten, *Quantum field theory and the Jones polynomial*, Commun. Math. Phys. 121 (1989) ([Witten 1989](https://doi.org/10.1007/BF01217730))"
   - "Kock, *Frobenius Algebras and 2D Topological Quantum Field Theories*"
+  - "**Review:** D. S. Freed, *The cobordism hypothesis* ([Freed 2012](https://arxiv.org/abs/1210.5100)). Use it for extended topological field theories."
 cards:
   - q: What is a TQFT in the Atiyah–Segal sense?
     a: A symmetric monoidal functor from the cobordism category (spaces and spacetimes between them) to vector spaces.

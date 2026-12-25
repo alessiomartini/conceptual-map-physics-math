@@ -39,6 +39,7 @@ connections: [differential-geometry, algebraic-geometry, category-theory, topolo
 resources:
   - "Hatcher, *Algebraic Topology* (free online)"
   - "Nakahara, *Geometry, Topology and Physics*"
+  - "**Review:** C. Nash, *Topology and physics-a historical essay* ([Nash 1997](https://arxiv.org/abs/hep-th/9709135)). Use it for where topology entered physics."
 cards:
   - q: Who proved the Poincaré conjecture and how?
     a: Grigori Perelman (2002–2003), using Hamilton's Ricci flow with surgery; also proving Thurston's geometrization.

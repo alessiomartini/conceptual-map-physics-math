@@ -34,6 +34,8 @@ frontiers:
   - Geometric Langlands; quantum groups; exceptional structures in physics (E₈ in heterotic strings).
 connections: [group-theory, linear-algebra, differential-geometry, gauge-theory, symmetries, number-theory]
 prerequisites: [group-theory, linear-algebra]
+resources:
+  - "**Review:** R. Slansky, *Group theory for unified model building* ([Slansky 1981](https://doi.org/10.1016/0370-1573%2881%2990092-2)). Use it for representation tables and branching rules used in physics."
 cards:
   - q: What are the exceptional simple Lie algebras?
     a: $G_2, F_4, E_6, E_7, E_8$.
