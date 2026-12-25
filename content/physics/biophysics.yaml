@@ -34,6 +34,9 @@ applications:
 frontiers:
   - Physics of learning in neural systems; active matter in tissues; information-theoretic optimality in development.
 connections: [statistical-mechanics, non-equilibrium, complex-systems, information-theory, networks]
+resources:
+  - "**Review:** Gnesotto, Mura, Gladrow, Broedersz, *Broken detailed balance and non-equilibrium dynamics in living systems* ([Gnesotto et al. 2017](https://arxiv.org/abs/1710.03456)). Use it for measuring non-equilibrium activity in living matter."
+  - "**Review:** T. Mora, W. Bialek, *Are biological systems poised at criticality?* ([Mora–Bialek 2010](https://arxiv.org/abs/1012.2242)). Use it for the evidence for criticality in biological data."
 cards:
   - q: What is kinetic proofreading?
     a: Spending free energy (e.g. GTP hydrolysis) on irreversible intermediate steps to amplify discrimination beyond equilibrium limits (Hopfield 1974). ([Hopfield 1974](https://doi.org/10.1073/pnas.71.10.4135))
