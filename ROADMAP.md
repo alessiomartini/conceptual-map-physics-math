@@ -69,8 +69,10 @@ Single file for todo, ideas, decisions and diary, read by Projects Overview
   download it from a stable URL.
 - [ ] Scheduled job that syncs the D1 feedback into the repo (as in eating-amsterdam) instead of reading it by hand (now an idea of the shared `site-notes` repo).
 - [x] Map: optional "threads only" view that highlights the fields a selected thread passes through.
-- [ ] Site note #7 (2026-10-05): use review papers as references for each field, e.g. the Snowmass 2021
-  reports for high-energy physics (verify ids via the arXiv API, as for the original-paper links).
+- [x] Site note #7 (2026-10-05): 1–2 review papers per field under "Where to read more" (Snowmass 2021 where
+  pertinent), ids checked against the arXiv / Crossref APIs.
+- [ ] Review paper still missing for: classical field theory, linear algebra, functional analysis, real analysis,
+  ordinary differential equations, philosophy of physics, philosophy of mathematics.
 - [x] Site note #9 (2026-10-06): hydrodynamics with higher-form symmetries (MHD as the hydrodynamics of a
   1-form symmetry, Grozdanov–Hofman–Iqbal) and anomalous hydrodynamics (ABJ / chiral magnetic effect): thread
   `content/concepts/hydrodynamics-symmetries-anomalies.yaml`, with experiments and what exists beyond the basic
@@ -98,6 +100,7 @@ Links to original papers closed on 2026-11-07 after 13 batches: the ~110 key_res
   of physics/mathematics, concept threads, feedback Worker, content review, public GitHub Pages site.
 
 ## Log
+- 2026-12-25: 🤖 review papers added to the fields (site note #7); seven fields left without one (no suitable review verified)
 - 2026-12-25: 🤖 new thread "Hydrodynamics with higher-form symmetries and anomalies" (site note #9), links from hydrodynamics, plasma physics, generalized symmetries and anomalies; ids checked against the arXiv / Crossref APIs
 - 2026-12-24: map labels keep a constant size on screen, never overlap each other and appear as you zoom in; note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel
 - 2026-11-21: 🤖 ROADMAP translated to English (language rule: projects in English or bilingual EN/IT). 🤖 Checked that the threads "Variational principles" and "Linearity and superposition" already exist in `content/concepts/` (both with `thread`, `caveats`, FAQ and paper links): no duplicates written; closed the entries "New concept threads" and "More threads", every listed lead now has a thread. Before: Two more concept threads, "Generalized symmetries" and "Anomalies" ("Renormalization group flow" not written: the RG is already at the core of universality and scaling-dimensional-analysis; 61 distinct paper links now verified on Crossref/arXiv, title-author-year checked; discarded Coleman–Jackiw 1971, Coleman–Grossman 1982 and Coon–Holstein 2002, non-matching DOIs); `make check` with no warnings, site rebuilt. Before: two new concept threads, "Lagrangian vs Hamiltonian" and "Why mathematics fits physics" (11 paper links verified on Crossref/arXiv: Wigner 1960, Hamming 1980, Dirac 1950 and 1958, Anderson–Bergmann 1951, Feynman 1948, Forest–Ruth 1990, Yang–Mills 1954, Witten 1989, Candelas et al. 1991, Tegmark 2007; skipped Noether 1918 and ADM 1962, only arXiv reprints); `make check` with no warnings, site rebuilt.; fourteenth batch of 22 links to original papers (verified on Crossref) on 19 milestones; fifteenth batch of 23 links on 20 entries
